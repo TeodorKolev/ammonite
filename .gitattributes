@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+# Windows batch files need CRLF line endings.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets.
+*.png binary
+*.webp binary
+*.jpg binary
+*.wav binary
+*.sf2 binary

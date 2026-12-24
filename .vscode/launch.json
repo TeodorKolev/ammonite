@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug style-player",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": { "args": ["build", "--bin=style-player"] },
+            "args": [],
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

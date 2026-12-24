@@ -1,0 +1,20 @@
+# --- Rust ----------------------------------------------------------------
+/target/
+
+# --- Editors and OS ------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+
+# --- Korg content: never commit proprietary data -------------------------
+# Put user-provided Korg files under fixtures/local/ (see fixtures/README.md).
+/fixtures/local/
+*.KST/
+*.kst/
+*.SET/
+*.set/
+*.STG
+*.stg
+*.STY
+*.sty

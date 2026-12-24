@@ -1,0 +1,15 @@
+[package]
+name = "style-player"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+cpal = "0.18.2"
+eframe = "0.38.1"
+midir = "0.11.2"
+rtrb = "0.4.1"
+
+[dev-dependencies]
+egui_kittest = { version = "0.38.1", features = ["wgpu", "snapshot"] }
+image = { version = "0.25.10", default-features = false, features = ["png"] }
